@@ -116,3 +116,7 @@ a specific file
 `git checkout -- <file>`
 * To discard previous commits all files
 	`git checkout -- .`
+
+### Changing a commit message
+* If a commit message contains unclear, incorrect, or sensitive information, you can amend it locally and push a new commit
+`git commit --amend`
