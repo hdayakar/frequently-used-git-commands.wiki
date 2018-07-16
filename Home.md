@@ -32,6 +32,8 @@
 ### Status
 * List the files you've changed and those you still need to add or commit
 `git status`
+* Push code the first time after creating branch
+`git push --set-upstream origin meta-tag`
 
 ### Checkout
 * Switch from one branch to another
